@@ -784,7 +784,7 @@ function menu(){S.view=menu;chrome();
   if(c)return `<div style="opacity:.55">🔒 ${m}${w?`<br><small>${w[0]} → ${w[1]}</small>`:`<br><small>${A('غير متاح الآن','Not open now')}</small>`}</div>`;
   return `<div class="on" style="cursor:pointer" onclick="pickMod('${k}')">${m}${w?`<br><small>${A('حتى','until')} ${w[1]}</small>`:''}</div>`}).join('')}</div></div>`}
 const _f0=finish;finish=function(){S.live=false;chrome();_f0()};
-const API='PASTE_APPS_SCRIPT_URL_HERE';
+const API='https://script.google.com/macros/s/AKfycbwZ8h_nr_bksGqMMhVXBUHLHogan87APsd4dEUzL6felq7NHw04I5ELAmFNayeUMnVlWg/exec';
 async function api(a,d){const r=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:a,...d})});return r.json()}
 async function login(){const n=$('n').value.trim(),i=$('i').value.trim(),e=$('e').value.trim();
  if(n.split(/\s+/).length<3||!i||!/^\S+@\S+\.\S+$/.test(e)){$('er').textContent=t(T.err);return}
